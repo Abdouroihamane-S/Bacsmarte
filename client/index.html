@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BacSmart — Système Intelligent pour le BAC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#accueil" class="logo">Bac<span>Smart</span></a>
+      <ul class="nav-links">
+        <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+        <li><a href="#cours">Cours</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#progression">Progression</a></li>
+        <li><a href="#conseils">Conseils</a></li>
+        <li><a href="#equipe">Équipe</a></li>
+      </ul>
+      <button type="button" class="btn-nav" id="openAuth">Connexion</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="accueil">
+    <div class="hero-content">
+      <span class="hero-badge">Système Intelligent BAC</span>
+      <h1>Préparez votre BAC<br /><em>avec intelligence</em></h1>
+      <p class="hero-sub">Une plateforme numérique pensée pour les candidats au Baccalauréat. Cours, exercices, suivi personnalisé et conseils d'orientation — tout en un seul endroit.</p>
+      <div class="hero-actions">
+        <a href="#fonctionnalites" class="btn-primary">Découvrir la plateforme</a>
+        <a href="#cours" class="btn-ghost">Voir les cours →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>6</strong><span>Matières</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><strong>200+</strong><span>Exercices</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><strong>100%</strong><span>Gratuit</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="card-float card-1">
+        <div class="card-icon">📚</div>
+        <div class="card-text"><strong>Mathématiques</strong><br/><small>42 fiches disponibles</small></div>
+      </div>
+      <div class="card-float card-2">
+        <div class="card-icon">✅</div>
+        <div class="card-text"><strong>Quiz terminé !</strong><br/><small>Score : 18/20</small></div>
+      </div>
+      <div class="card-float card-3">
+        <div class="card-icon">📈</div>
+        <div class="card-text"><strong>Progression</strong><br/><small>+12% cette semaine</small></div>
+      </div>
+      <div class="hero-circle"></div>
+    </div>
+  </section>
+
+  <!-- FONCTIONNALITÉS -->
+  <section class="section" id="fonctionnalites">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Ce que nous offrons</span>
+        <h2>Tout ce dont vous avez besoin<br />pour réussir votre BAC</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">📖</div>
+          <h3>Cours & Fiches de Révision</h3>
+          <p>Des contenus pédagogiques clairs et structurés par matière et par série, rédigés par des enseignants expérimentés.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>Quiz & Exercices Interactifs</h3>
+          <p>Entraînez-vous avec des QCM, des exercices de calcul et des questions ouvertes adaptés à votre niveau.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Suivi de Progression</h3>
+          <p>Visualisez vos résultats, identifiez vos points faibles et suivez votre progression semaine après semaine.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🧭</div>
+          <h3>Orientation & Conseils BAC</h3>
+          <p>Découvrez les filières, les débouchés et obtenez des conseils méthodologiques pour aborder les épreuves sereinement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURS -->
+  <section class="section section-alt" id="cours">
+    <div class="container">
+      <div class="split">
+        <div class="split-text">
+          <span class="section-label">Cours & Fiches</span>
+          <h2>Des ressources pédagogiques pour toutes les séries</h2>
+          <p>Nos fiches de révision couvrent l'ensemble du programme du BAC. Chaque fiche est structurée, illustrée et directement applicable.</p>
+          <div class="matieres">
+            <span class="matiere">Mathématiques</span>
+            <span class="matiere">Français</span>
+            <span class="matiere">Physique-Chimie</span>
+            <span class="matiere">SVT</span>
+            <span class="matiere">Histoire-Géo</span>
+            <span class="matiere">Philosophie</span>
+            <span class="matiere">Anglais</span>
+          </div>
+          <div class="series-filter">
+            <button class="serie active">Toutes séries</button>
+            <button class="serie">Série L</button>
+            <button class="serie">Série S</button>
+            <button class="serie">Série C</button>
+          </div>
+        </div>
+        <div class="split-visual">
+          <div class="fiche-preview">
+            <div class="fiche-header">
+              <span class="fiche-tag">Mathématiques — Série S</span>
+              <span class="fiche-level">Niveau avancé</span>
+            </div>
+            <h4>Les Suites Numériques</h4>
+            <div class="fiche-body">
+              <div class="fiche-section"><strong>Définition</strong><p>Une suite numérique est une fonction définie sur ℕ ou une partie de ℕ...</p></div>
+              <div class="fiche-section"><strong>Propriétés clés</strong>
+                <ul>
+                  <li>Suite arithmétique : u<sub>n+1</sub> = u<sub>n</sub> + r</li>
+                  <li>Suite géométrique : u<sub>n+1</sub> = u<sub>n</sub> × q</li>
+                </ul>
+              </div>
+            </div>
+            <div class="fiche-footer">
+              <span>📄 3 pages</span>
+              <span>⏱ 15 min</span>
+              <a href="#">Lire la fiche →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="section" id="quiz">
+    <div class="container">
+      <div class="split split-reverse">
+        <div class="split-visual">
+          <div class="quiz-preview" id="quizApp">
+            <div id="quizLoginPrompt" class="quiz-login-prompt" hidden>
+              <p>Connectez-vous pour enregistrer votre score et suivre votre progression.</p>
+              <button type="button" class="btn-primary btn-sm" id="quizOpenAuth">Se connecter</button>
+            </div>
+            <div class="quiz-top">
+              <span id="quizCounter">Question 1 / 5</span>
+              <div class="quiz-bar"><div class="quiz-bar-fill" id="quizBarFill" style="width:20%"></div></div>
+            </div>
+            <div class="quiz-question">
+              <p id="quizQuestionText">Chargement...</p>
+            </div>
+            <div class="quiz-options" id="quizOptions"></div>
+            <div class="quiz-actions">
+              <button type="button" class="btn-primary btn-sm" id="quizNext" disabled>Suivant</button>
+              <button type="button" class="btn-ghost btn-sm" id="quizRestart" hidden>Recommencer</button>
+            </div>
+            <div class="quiz-score">Score actuel : <strong id="quizScore">0 / 5</strong></div>
+            <p class="quiz-feedback" id="quizFeedback"></p>
+          </div>
+        </div>
+        <div class="split-text">
+          <span class="section-label">Quiz & Exercices</span>
+          <h2>Testez vos connaissances en conditions réelles</h2>
+          <p>Des centaines d'exercices interactifs pour vous entraîner efficacement. QCM, questions ouvertes, calculs — chaque exercice est corrigé automatiquement avec des explications détaillées.</p>
+          <ul class="check-list">
+            <li>✓ Quiz adaptatifs selon votre niveau</li>
+            <li>✓ Correction instantanée avec explication</li>
+            <li>✓ Exercices classés par difficulté</li>
+            <li>✓ Simulations d'épreuves complètes</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRESSION -->
+  <section class="section section-alt" id="progression">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Suivi de Progression</span>
+        <h2>Votre tableau de bord personnel</h2>
+        <p class="section-sub">Suivez vos résultats en temps réel et identifiez les matières à retravailler.</p>
+      </div>
+      <div id="progressLoginPrompt" class="progress-login-prompt" hidden>
+        <p>Connectez-vous pour voir votre progression personnelle.</p>
+        <button type="button" class="btn-primary btn-sm" id="progressOpenAuth">Se connecter</button>
+      </div>
+      <div class="dashboard-preview" id="dashboard">
+        <div class="dash-card">
+          <div class="dash-label">Taux de réussite global</div>
+          <div class="dash-value" id="dashSuccessRate">—</div>
+          <div class="dash-bar"><div class="dash-fill" id="dashSuccessBar" style="width:0%"></div></div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-label">Quiz complétés</div>
+          <div class="dash-value" id="dashCompleted">0</div>
+          <div class="dash-sub">enregistrés sur la plateforme</div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-label">Dernière activité</div>
+          <div class="dash-value dash-value-sm" id="dashLastActivity">—</div>
+          <div class="dash-sub">date du dernier quiz</div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-label">Meilleure matière</div>
+          <div class="dash-value" id="dashBestSubject">—</div>
+          <div class="dash-sub" id="dashBestScore">—</div>
+        </div>
+        <div class="dash-card dash-wide">
+          <div class="dash-label">Progression par matière</div>
+          <div class="progress-bars" id="progressBars">
+            <p class="progress-empty">Aucun quiz enregistré pour le moment.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONSEILS -->
+  <section class="section" id="conseils">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Orientation & Conseils</span>
+        <h2>Préparez-vous avec méthode</h2>
+      </div>
+      <div class="conseils-grid">
+        <div class="conseil-card">
+          <div class="conseil-num">01</div>
+          <h3>Choisir sa filière</h3>
+          <p>Découvrez les séries du BAC (L, S, C…), leurs matières phares et les débouchés vers l'enseignement supérieur.</p>
+        </div>
+        <div class="conseil-card">
+          <div class="conseil-num">02</div>
+          <h3>Organiser ses révisions</h3>
+          <p>Techniques de mémorisation, plannings types, gestion du stress — nos conseils méthodologiques pour réviser efficacement.</p>
+        </div>
+        <div class="conseil-card">
+          <div class="conseil-num">03</div>
+          <h3>Réussir le jour J</h3>
+          <p>Conseils pratiques pour aborder les épreuves sereinement : gestion du temps, présentation des copies, pièges à éviter.</p>
+        </div>
+        <div class="conseil-card">
+          <div class="conseil-num">04</div>
+          <h3>Calendrier des épreuves</h3>
+          <p>Toutes les dates importantes du BAC : inscriptions, épreuves écrites, oraux et délibérations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TÉMOIGNAGE -->
+  <section class="section-temoignage">
+    <div class="container">
+      <blockquote>
+        "Grâce à BacSmart, j'ai pu organiser mes révisions efficacement. Le suivi de progression m'a aidé à identifier mes points faibles et à les corriger avant l'examen."
+      </blockquote>
+      <cite>— Aminata S., candidate au BAC série S</cite>
+    </div>
+  </section>
+
+  <!-- ÉQUIPE -->
+  <section class="section section-alt" id="equipe">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Notre Équipe</span>
+        <h2>Quatre étudiants, un projet commun</h2>
+        <p class="section-sub">Développé dans le cadre du module Atelier Créatif — Groupe ISI, Avril 2026.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar">AD</div>
+          <h4>Aliou DIAGO</h4>
+          <span class="team-role">Chef de Projet</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">SA</div>
+          <h4>Said Ali ABDOUROIHAMANE</h4>
+          <span class="team-role">Développeur Principal</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">SD</div>
+          <h4>Souadou DIALLO</h4>
+          <span class="team-role">Design & Contenu</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">IB</div>
+          <h4>Ibrahima BA</h4>
+          <span class="team-role">Développeur Front-end</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <h2>Intéressé par le projet ?</h2>
+        <p>Laissez-nous votre message et nous vous répondrons dans les plus brefs délais.</p>
+        <div class="contact-form">
+          <div class="form-row">
+            <input type="text" id="name" placeholder="Votre nom" />
+            <input type="email" id="email" placeholder="Votre email" />
+          </div>
+          <textarea id="message" placeholder="Votre message..."></textarea>
+          <button class="btn-primary" type="button" id="sendMessage">Envoyer le message</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#accueil" class="logo">Bac<span>Smart</span></a>
+          <p>Système intelligent pour accompagner les candidats au Baccalauréat.</p>
+        </div>
+        <div class="footer-links">
+          <strong>Navigation</strong>
+          <a href="#fonctionnalites">Fonctionnalités</a>
+          <a href="#cours">Cours</a>
+          <a href="#quiz">Quiz</a>
+          <a href="#progression">Progression</a>
+          <a href="#conseils">Conseils</a>
+          <a href="#equipe">Équipe</a>
+        </div>
+        <div class="footer-links">
+          <strong>Projet</strong>
+          <a href="#">GitHub</a>
+          <a href="#">Trello</a>
+          <a href="#">Cahier des charges</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 BacSmart — Groupe ISI — Atelier Créatif</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL AUTH -->
+  <div class="modal-overlay" id="authModal" hidden>
+    <div class="auth-modal" role="dialog" aria-labelledby="authTitle" aria-modal="true">
+      <button type="button" class="modal-close" id="closeAuth" aria-label="Fermer">&times;</button>
+
+      <aside class="auth-panel auth-panel-brand">
+        <div class="auth-brand-content">
+          <a href="#accueil" class="logo auth-logo">Bac<span>Smart</span></a>
+          <p class="auth-tagline">Votre espace personnel pour réussir le BAC.</p>
+          <ul class="auth-benefits">
+            <li>
+              <span class="auth-benefit-icon">📊</span>
+              <div>
+                <strong>Suivi de progression</strong>
+                <span>Visualisez vos résultats par matière</span>
+              </div>
+            </li>
+            <li>
+              <span class="auth-benefit-icon">🎯</span>
+              <div>
+                <strong>Quiz interactifs</strong>
+                <span>Entraînez-vous et enregistrez vos scores</span>
+              </div>
+            </li>
+            <li>
+              <span class="auth-benefit-icon">📚</span>
+              <div>
+                <strong>Ressources gratuites</strong>
+                <span>Cours, fiches et conseils d'orientation</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="auth-brand-decoration"></div>
+      </aside>
+
+      <div class="auth-panel auth-panel-form">
+        <div class="auth-form-header">
+          <span class="section-label" id="authBadge">Espace candidat</span>
+          <h3 id="authTitle">Connexion</h3>
+          <p class="auth-subtitle" id="authSubtitle">Accédez à votre tableau de bord et suivez votre progression.</p>
+        </div>
+
+        <div class="auth-tabs">
+          <button type="button" class="auth-tab active" data-tab="login">Connexion</button>
+          <button type="button" class="auth-tab" data-tab="register">Inscription</button>
+        </div>
+
+        <form id="authForm" class="auth-form" novalidate>
+          <div class="form-field" id="authNameField" hidden>
+            <label for="authName">Nom complet</label>
+            <div class="input-wrap">
+              <span class="input-icon" aria-hidden="true">👤</span>
+              <input type="text" id="authName" placeholder="Ex. Aminata Diallo" autocomplete="name" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="authEmail">Adresse email</label>
+            <div class="input-wrap">
+              <span class="input-icon" aria-hidden="true">✉️</span>
+              <input type="email" id="authEmail" placeholder="vous@exemple.com" autocomplete="email" required />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="authPassword">Mot de passe</label>
+            <div class="input-wrap">
+              <span class="input-icon" aria-hidden="true">🔒</span>
+              <input type="password" id="authPassword" placeholder="Minimum 4 caractères" autocomplete="current-password" required minlength="4" />
+              <button type="button" class="input-toggle" id="togglePassword" aria-label="Afficher le mot de passe">👁</button>
+            </div>
+          </div>
+
+          <div class="auth-alert auth-alert-error" id="authError" hidden role="alert"></div>
+          <div class="auth-alert auth-alert-success" id="authSuccess" hidden role="status"></div>
+
+          <button type="submit" class="btn-primary auth-submit" id="authSubmit">
+            <span class="auth-submit-text">Se connecter</span>
+            <span class="auth-spinner" id="authSpinner" hidden></span>
+          </button>
+        </form>
+
+        <p class="auth-switch">
+          <span id="authSwitchText">Pas encore de compte ?</span>
+          <button type="button" class="auth-switch-link" id="authSwitchTab">Créer un compte</button>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MENU UTILISATEUR -->
+  <div class="user-menu-overlay" id="userMenuOverlay" hidden></div>
+  <div class="user-menu" id="userMenu" hidden>
+    <div class="user-menu-header">
+      <div class="user-avatar" id="userAvatar">AD</div>
+      <div>
+        <strong id="userMenuName">Utilisateur</strong>
+        <span id="userMenuEmail">email@exemple.com</span>
+      </div>
+    </div>
+    <button type="button" class="user-menu-item" id="goProgress">📊 Voir ma progression</button>
+    <button type="button" class="user-menu-item user-menu-logout" id="logoutBtn">Déconnexion</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
